@@ -1,4 +1,4 @@
-# Nya <img src="https://raw.githubusercontent.com/Sirspam/Sirspam/main/chocola_mini_sitting.png" align="right" width="150">
+# Nya <img src="Nya/Resources/Chocola_Mini_Sitting.png" align="right" width="150">
 
 A BeatSaber mod for displaying nya-tastic images from various web APIs
 
