@@ -147,7 +147,8 @@ namespace Nya.Utils
                 return false;
             }
 
-            if (_latestRequests.TryGetValue(imageView, out var latest) && !ReferenceEquals(latest, imageInfo))
+            // No entry means a newer request already finished and removed it
+            if (!_latestRequests.TryGetValue(imageView, out var latest) || !ReferenceEquals(latest, imageInfo))
             {
                 _siraLog.Debug($"{imageName}: discarding {imageInfo.GetFileName()}, a newer image was requested");
                 return false;
