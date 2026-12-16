@@ -52,6 +52,6 @@ Feel free to point out any suggestions or improvements by submitting a PR or con
 
 Nya fetches a list of APIs to use from a JSON file, the URL to this JSON is stored as the field `ImageSourcesJsonLink` in [Plugin.cs](https://github.com/Loloppe/Nya/blob/main/Nya/Plugin.cs).
 
-For contributing APIs to this repo, please modify [ImagesSources.json](https://github.com/Loloppe/Nya/blob/dev/ImageSources.json) and create a pull request with your changes.
+For contributing APIs to this repo, please modify [ImagesSources.json](https://github.com/Loloppe/Nya/blob/main/ImageSources.json) and create a pull request with your changes.
 
 For personal use, please feel free to change `ImageSourcesJsonLink` to point to your JSON file.
