@@ -1,7 +1,7 @@
 ﻿using System.Reflection;
-using System.Threading;
 using BeatSaberMarkupLanguage;
 using Nya.Configuration;
+using OculusStudios.Platform.Core;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using Zenject;
@@ -15,15 +15,15 @@ namespace Nya.Components
 		
 		private bool _isBogShamb;
 		private PluginConfig _pluginConfig = null!;
-		private IPlatformUserModel _platformUserModel = null!;
+		private IPlatform _platform = null!;
 
 		[Inject]
-		public async void Construct(PluginConfig pluginConfig, IPlatformUserModel platformUserModel)
+		public void Construct(PluginConfig pluginConfig, IPlatform platform)
 		{
 			_pluginConfig = pluginConfig;
-			_platformUserModel = platformUserModel;
+			_platform = platform;
 			
-			_isBogShamb = (await _platformUserModel.GetUserInfo(CancellationToken.None)).platformUserId == "76561198087340992";
+			_isBogShamb = _platform.user.userId.ToString() == "76561198087340992";
 		}
 
 		private void Awake()
@@ -35,7 +35,7 @@ namespace Nya.Components
 
 			if (_basicUIAudioManagerAudioSource == null)
 			{
-				_basicUIAudioManagerAudioSource = BeatSaberUI.BasicUIAudioManager.GetComponent<AudioSource>();
+				_basicUIAudioManagerAudioSource = BeatSaberUI.BasicUIAudioManager.GetComponentInChildren<AudioSource>();
 			}
 		}
 		
