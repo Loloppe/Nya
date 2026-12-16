@@ -17,10 +17,10 @@ namespace Nya
         // ImageSourcesJsonLink can also be a local path!
 #if DEVIMAGESOURCE
         public static string ImageSourcesJsonLink =
-            "https://raw.githubusercontent.com/Sirspam/Nya/dev/ImageSources.json";
+            "https://raw.githubusercontent.com/Loloppe/Nya/main/ImageSources.json";
 #else
         public static string ImageSourcesJsonLink =
-            "https://raw.githubusercontent.com/Sirspam/Nya/main/ImageSources.json";
+            "https://raw.githubusercontent.com/Loloppe/Nya/main/ImageSources.json";
 #endif
         public static string CustomImageSourcesPath => Path.Combine(UnityGame.UserDataPath, "Nya", "CustomImageSources.json");
         
