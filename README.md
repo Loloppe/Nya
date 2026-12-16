@@ -37,21 +37,21 @@ Images which are downloaded via Nya will be saved in the sfw / nsfw folders.
 
 ## Installation
 
-[Install](https://bsmg.wiki/pc-modding.html#install-mods) the latest version of [Nya](https://github.com/Sirspam/Nya/releases/latest) and the dependencies listed below.
+[Install](https://bsmg.wiki/pc-modding.html#install-mods) the latest version of [Nya](https://github.com/Loloppe/Nya/releases/latest) and the dependencies listed below.
 
 ### Dependencies
 
-- [SiraUtil](https://github.com/Auros/SiraUtil) _- Available in ModAssistant_
-- [BeatSaberMarkupLanguage](https://github.com/monkeymanboy/BeatSaberMarkupLanguage) _- Available in ModAssistant_
+- [SiraUtil](https://github.com/Auros/SiraUtil) _- Available in BSManager (BeatMods)_
+- [BeatSaberMarkupLanguage](https://github.com/monkeymanboy/BeatSaberMarkupLanguage) _- Available in BSManager (BeatMods)_
 
 ## Contribution
 
-Feel free to point out any suggestions or improvements by submitting a PR or contacting me on Discord ([Sirspam#7765](https://discordapp.com/users/232574143818760192)).
+Feel free to point out any suggestions or improvements by submitting a PR or contacting me on Discord (Loloppe).
 
 ### Adding APIs
 
-Nya fetches a list of APIs to use from a JSON file, the URL to this JSON is stored as the field `ImageSourcesJsonLink` in [Plugin.cs](https://github.com/Sirspam/Nya/blob/main/Nya/Plugin.cs).
+Nya fetches a list of APIs to use from a JSON file, the URL to this JSON is stored as the field `ImageSourcesJsonLink` in [Plugin.cs](https://github.com/Loloppe/Nya/blob/main/Nya/Plugin.cs).
 
-For contributing APIs to this repo, please modify [ImagesSources.json](https://github.com/Sirspam/Nya/blob/dev/ImageSources.json) and create a pull request with your changes.
+For contributing APIs to this repo, please modify [ImagesSources.json](https://github.com/Loloppe/Nya/blob/dev/ImageSources.json) and create a pull request with your changes.
 
 For personal use, please feel free to change `ImageSourcesJsonLink` to point to your JSON file.
